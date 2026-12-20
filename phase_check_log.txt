@@ -1,0 +1,13 @@
+﻿1 5 both rounded 5 fixed capacity 1
+6 330 both rounded 320 fixed capacity 35
+331 462 both rounded 132 fixed capacity 20
+463 508 both rounded 46 fixed capacity 8
+both, fixed, indices missed with the chosen maximum-coverage phases (503, 64, [11, 17, 55, 60, 66])
+Common tolerance needed for all 508, rounding both columns 5.833420885028318e-05 increase percent 16.66841770056635
+Excel row, Ah, offsets in microampere hours 56 27.5953 [np.float64(54.137199999360064), np.float64(51.76799999873083)]
+Excel row, Ah, offsets in microampere hours 61 27.5359 [np.float64(51.678100000174254), np.float64(49.31399999819064)]
+Excel row, Ah, offsets in microampere hours 67 27.4532 [np.float64(54.13700000289623), np.float64(51.78000000327643)]
+Excel rows, step, compatible, total 2 49 0.0011647541 1 48
+Excel rows, step, compatible, total 50 165 0.001164754 112 116
+Excel rows, step, compatible, total 166 258 0.0032243477 86 93
+Excel rows, step, compatible, total 260 305 0.0011647802 45 46

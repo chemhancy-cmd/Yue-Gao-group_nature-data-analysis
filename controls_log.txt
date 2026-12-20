@@ -1,0 +1,9 @@
+﻿Centre interval and bounding cycles 99.94319105194164 99.94319281640479 5395 9639
+CE count and values at upper limit 12005 96
+Mass intersection in grams 7.930962554857565 7.930962558696963
+Within Ah rounding tolerance 12002
+Top lags and median of longest run [(436, 125), (750, 17), (135, 12), (571, 10), (1201, 9)] 4.0
+Shared voltages, distinct levels and decreasing Excel rows 834 549 [ 44  54  72 105 114 123 138 167 173 183 200 207 235 245 469]
+Capacity scale, max residual, Excel row, RMS 2.5050769968039925 0.012783201439560798 636 0.00724145110602312
+Index increments (array([27., 28.]), array([151, 682]))
+Reported precisions reproduced 834 834

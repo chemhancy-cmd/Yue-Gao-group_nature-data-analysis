@@ -1,0 +1,52 @@
+﻿中文页码,英文页码,章节,证据编号与对象,中文标题,英文标题,重排前英文版页码,初稿对应页码
+1,1,概览,定量复核  /  2026 年 12 月 20 日,高悦课题组的《自然》论文数据复核,The Yue Gao group’s Nature paper,1,1
+2,2,概览,阅读指引,按电池体系和证据等级查阅,Contents by cell chemistry and evidence grade,2,2
+3,3,概览,阅读指引,怎样判断一项证据的分量,How to interpret the evidence,3,2
+4,4,磷酸铁锂,A1  /  图 5a,"12,005 个效率值可以按原顺序全部复现","All 12,005 efficiency values match one sequence",4,3
+5,5,磷酸铁锂,A1  /  反推舍入范围,这组效率值把分布中心限定得有多窄,How tightly do the values fix the centre?,5,4
+6,6,磷酸铁锂,A2  /  论文第 682 页,同一序列也出现在论文图形中,The same pattern appears in the published plot,6,5
+7,7,磷酸铁锂,A2  /  错位对照,错开一圈后，相关性降至接近零,Does the match depend on the order?,7,5–6
+8,8,磷酸铁锂,A3  /  图 5b,四圈放电曲线中有两对电压序列完全相同,Four discharge curves share voltage records,8,7
+9,9,磷酸铁锂,A3  /  两组之间的变换,跨组换算后，只有截止点差 8 mV,One transformed voltage misses at the cutoff,9,7–8
+10,10,磷酸铁锂,A3  /  跨图核对,每条曲线的容量终点都与图 5a 一致,The duplicated curves end at the listed capacities,10,9
+11,11,磷酸铁锂,B1  /  图 5a,"从第 3,745 圈起，隔圈出现容量中点",Alternating capacities become midpoints,12,31
+12,12,磷酸铁锂,B1  /  容量序列复核,相隔 436 圈，连续 125 对容量差值不变,A 125-cycle segment repeats after a fixed shift,13,32–33
+13,13,磷酸铁锂,C6  /  图 5a,六次补锂后，容量和效率各怎样变化,What changes at the six lithium additions?,14,44
+14,14,磷酸铁锂,C7  /  补充表 5、6,六次补锂的盐用量依据哪一组容量,Which capacities determined the salt doses?,15,45
+15,15,磷酸铁锂,C7  /  补充表 5、6,正文的恢复百分比与哪份记录一致,Which record reproduces the article text?,16,45–46
+16,16,磷酸铁锂,C11  /  图 5a,两列容量能否由同一组电量换算得到,What lies behind the two capacity columns?,17,47
+17,17,磷酸铁锂,标注核对  /  图 5b,"图例第三条曲线是第 3,725 圈还是第 3,745 圈",Which cycle does the third legend entry identify?,11,Added
+18,18,SPAN,B4  /  图 4d、4e,同一圈的库仑效率为何相差 3.81 个百分点,The two panels imply different efficiencies,34,34
+19,19,SPAN,B4  /  图 4e,统一质量基准后，四圈的电量与比能量对照,Four cycles on a common charge and energy basis,35,34–35
+20,20,SPAN,B5  /  图 4d,比能量除以容量后，出现分段变化的步长,The ratio reveals a moving voltage grid,36,10
+21,21,SPAN,B5  /  舍入条件,为什么同一模型会得到 501 行和 37 行两种结果,Why 501 matches and 37 matches both matter,37,11
+22,22,SPAN,B5  /  精确性检验,每组三行都能通过，为什么四行放在一起却矛盾,Local agreement does not guarantee one exact fit,38,12
+23,23,SPAN,B5  /  起点敏感性,允许各段另选起点，最多有 503 行相容,A second parameter choice fits 503 of 508 rows,39,15
+24,24,SPAN,B6  /  图 4d,容量列本身也出现等间距分布,A separate grid appears in the capacity column,40,16
+25,25,SPAN,B5、B6  /  容量精度,保留更多容量小数位，能解释比能量吗,Can extra capacity digits explain the energy values?,41,13
+26,26,SPAN,B5  /  未舍入数据,反推的小数位能证明到哪一步,How much can a reconstruction establish?,42,13–14
+27,27,SPAN,B8  /  扩展数据图 9f、9h,循环前后的正极照片是否包含同一视野,Do the two cathode images show a common field?,43,21
+28,28,SPAN,B8  /  扩展数据图 9f、9h,把视野重合与标尺冲突分开核查,The overlap and the scale bars require separate checks,44,21–22
+29,29,SPAN,C3  /  图 4d,80.1% 的容量保持率以什么为分母,What is the denominator for 80.1% retention?,33,36
+30,30,SPAN,C4  /  图 4g 与补充表 3,哪一条放电曲线支持 388 Wh/kg,Which discharge supports 388 Wh/kg?,31,37–38
+31,31,SPAN,C5  /  电量收支模型,累计电量差达到估算余量，是否意味着锂耗尽,An inventory crossing is not an exhaustion date,32,42–43
+32,32,SPAN,C12  /  图 4g,达到 4.0 V 后，补锂曲线仍在继续,The supply curve continues above 4.0 V,30,39
+33,33,SPAN,C13  /  图 4f 与扩展数据图 9q,两种补锂方式的照片是否使用了同一只软包,A similar pouch appears in two supply illustrations,29,30
+34,34,SPAN,Q  /  补充表 3 与扩展数据图 9,61 Ah 补锂量对应多少物料,What would supplying 61 Ah require?,27,40
+35,35,SPAN,Q  /  补充表 3 与扩展数据图 9q,化成期间有多少物料进入和离开电芯,How much material enters and leaves the cell?,28,40–41
+36,36,Cr₈O₂₁,B2  /  图 2d 与图 4b,两次首充的 834 个电压读数逐点相同,The two first charges share 834 voltage readings,18,25
+37,37,Cr₈O₂₁,B2  /  图 2d 与图 4b,逐行对照首充电压及局部回落,"The shared voltage sequence, row by row",19,25–26
+38,38,Cr₈O₂₁,B3  /  图 4c 与扩展数据图 8d,图 4c 的容量更接近哪一组电池,Which Cr8O21 cell does Fig. 4c represent?,21,28–29
+39,39,Cr₈O₂₁,C1  /  图 2d 与图 4b,电压相同，两条容量轴如何换算,How the capacity axes are related,20,27
+40,40,Cr₈O₂₁,C8  /  图 4b 与图 4c,前两圈的放电终点能否逐一对应,Do the first two discharge capacities agree?,26 / 21,29 / added panel
+41,41,Cr₈O₂₁,C2  /  图 4c,46 个二阶差分都接近同一步长的整数倍,All 46 second differences fit one common spacing,22,17–18
+42,42,Cr₈O₂₁,C2  /  分段检验,只用前段估计步长，后段还能吻合吗,Can the early cycles identify the later spacing?,23,19
+43,43,Cr₈O₂₁,C2  /  容量重建,同一组参数能重建全部 48 个表列容量,One model also fits all 48 printed capacities,24,20
+44,44,Cr₈O₂₁,C2  /  完整计算表,46 个带符号倍数及其残差,All 46 signed multipliers and residuals,25,54
+45,45,其他测试,B7  /  补充图 12e、13e,两项补充实验的充电曲线几乎重合,Two supplementary charge traces almost coincide,45,23
+46,46,其他测试,B7  /  补充图 12e、13e,接近程度延续到充电末段的陡升区,The close match extends through the final rise,46,24
+47,47,其他测试,C9  /  图 3c,核磁谱的化学位移列与强度列完全重复,The NMR export leaves the axes ambiguous,47,48
+48,48,独立核查建议,核查原则,怎样判断一项疑点是否已经解释,What an independent reviewer can resolve,50,51 / 43
+49,49,独立核查建议,原始资料清单,应优先保全和调取哪些原始记录,What an independent reviewer should request,51,52
+50,50,附录,文件来源与复算方法,如何定位原始文件并重复计算,Source register and reproduction guide,52,53
+51,51,附录,原始表格  /  电池设计与补锂,两种电芯分别采用什么计算基准,"Two cell designs, two sets of assumptions",53,Added

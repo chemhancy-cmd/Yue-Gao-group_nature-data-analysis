@@ -1,0 +1,53 @@
+﻿page,file,caption
+1,im1_0.png,"Published panels • Left, Fig. 5a, commercial graphite / LiFePO4 cell, 12,005 cycles (article p. 682). Right, Fig. 4d, anode-less SPAN cell, 508 observations (article p. 681). Cropped from the publisher’s PDF without alteration."
+4,im3_0.png,"Published panel • Fig. 5a,b, Nature 638, p. 682. Panel a carries the efficiency series tested here."
+4,im3_1.png,"Calculation from Source Data • Rings show published values. Orange crosses show the calculation. The seed comparison at right uses all 12,005 positions and holds the other settings fixed."
+6,im5_0.png,"Published panel • Fig. 5a, article p. 682. The efficiency markers above the capacity curve are the vector objects read in this test."
+6,im5_1.png,Calculation from Source Data • Each dot pairs efficiency x (%) with marker height y (PDF points). The right panel pairs each marker with the next efficiency. Both panels use the same axes. Points overlap at repeated values.
+8,im7_0.png,"Published panel • Fig. 5b, article p. 682. Discharge curves at cycles 5,578, 7,177, 10,007 and 11,818."
+8,im7_1.png,Calculation from Source Data • Navy shows the earlier voltage and dashed orange the later voltage. Points are matched by order within the discharge branch. Neither voltage trace was scaled.
+9,im8_0.png,Calculation from Source Data • All 343 errors are shown. Row 344 is the only exception after rounding.
+10,im9_0.png,"Published panel • Fig. 5b, article p. 682. The legend assigns a different cycle number to each curve."
+11,im31_0.png,"Published panel • Fig. 5a capacity curve, article p. 682. The alternating midpoints begin at cycle 3,745."
+11,im31_1.png,Calculation from Source Data • The left panel shows the full record. Rings on the right mark alternating interior points. Counts exclude triples crossing a supply boundary or containing a missing value.
+12,im32_0.png,Calculation from Source Data • At left the later values are shifted up by 0.0327 Ah. At right the signed difference is plotted before that adjustment. Orange marks all 125 consecutive pairs.
+13,im44_0.png,Calculation from Source Data • Each position corresponds to one addition in table order. Positive bars indicate increases. The right axis is in percentage points.
+14,im45_0.png,Published panel • Supplementary Table 5 (SI p. S31). LiSO2CF3 supplementation amounts.
+14,im45_1.png,Calculation from Source Data • Differences of the displayed four-decimal doses. Rounding four input capacities can explain at most 4 × 0.00005 / 0.1915 ≈ 1.04 mg before rounding the doses.
+15,ST6.png,"Published panel • SI Table 6, S32. Commercial pouch cell components and listed electrolyte mass."
+17,F5b.png,"Published panel • Original Fig. 5b, p. 682. The third legend entry, in violet, is preserved as printed. M5 identifies this branch in G1. The 347 paired capacity and voltage readings occupy H2:I348."
+18,im34_0.png,"Published panel • Fig. 4d,e, article p. 681. The Fig. 4e curves at cycles 6, 100, 200 and 400 are compared with the Fig. 4d efficiency."
+18,im34_1.png,"Calculation from Source Data • Left, cycle 400. Right, the four efficiency differences in percentage points, indexed by cycle. At cycle 400 the displayed branches differ in length by 20.7122 mAh/g."
+20,im10_0.png,"Published panel • Fig. 4d, article p. 681. The energy (Wh/kg) and capacity (Ah) series whose ratio is analysed here."
+20,im10_1.png,Calculation from Source Data • A. Step counts (rings) almost cover their nearest integers (crosses). B. The fixed 6–330 grid loses alignment after 330. Guides mark 331 and 463.
+24,im16_0.png,"Calculation from Source Data • Signed distance from the nearest grid location, in fractions of a step. Vertical lines delimit the tested interval. Cycle 226 has a small but measurable deviation. The wider window shows the loss of alignment outside the segment."
+25,im13_0.png,"Published panel • Fig. 4d, article p. 681. The tests below use the capacity (Ah) and energy (Wh/kg) columns behind this panel, cycles 1 to 508."
+26,im14_0.png,"Model comparison from the supplied review. The plotted reconstruction allows inferred capacity digits. Compatibility with two rounding intervals is possible in 501 rows. With printed capacities fixed, 37 products round to the printed energies."
+27,im21_0.png,Published panel • Extended Data Fig. 9e–h. Panels f (“original cathode”) and h (“cycled cathode”) are the second and fourth images.
+28,im21_1.png,"Comparison from the supplied review • ED Fig. 9f and 9h with the overlapping region boxed, and the two boxes side by side after alignment."
+29,F4d.png,"Published panel • Fig. 4d, p. 681. The printed label is 80.1%."
+29,im36_0.png,Calculation from Source Data • The same capacity history divided by two reference values. The first five cycles were at 0.2 C and the rest at 0.5 C. Dashed lines mark 80% and cycle 440. The curves begin at index 6.
+30,im37_0.png,"Published panel • Fig. 4g, article p. 681. Formation charge (green) and discharge (red)."
+30,im37_1.png,"Calculation from Source Data • Red branch from the published panel, redrawn in navy. The charge-weighted mean is 1.7650 V. The dashed line marks 1.84 V from SI Table 3. The horizontal axis is delivered capacity."
+31,im42_0.png,Calculation from Source Data • Blue shows the sum of inferred charge minus discharge. The horizontal line marks the modeled 18.115 Ah. Vertical guides mark index 385 and the previously suggested change in slope near 470.
+32,im39_0.png,Calculation from Source Data • Final portion of the 773-point supply curve. The horizontal dashed line is the stated cutoff. The vertical line marks its interpolated crossing at about 59.43 Ah using the SI loading.
+33,im30_0.png,"Published panel • Left, Fig. 4f (article p. 681). Right, Extended Data Fig. 9q."
+33,im30_1.png,"Comparison from the supplied review • Fig. 4f aligned to ED Fig. 9q, and their difference."
+34,im40_0.png,Published panel • Supplementary Table 3 (SI p. S29). design of the 388 Wh/kg pouch cell.
+34,im40_1.png,Calculation from Source Data • Both branch totals use SI Table 3 loading. The middle quantity is included in the supply input. It is not an extra charge.
+35,ED9q.png,"Published panel • ED Fig. 9q, article PDF p. 20. The published powder example uses a 45 °C, 102-hour charge."
+36,im25_0.png,"Published panel • Left, Fig. 2d (article p. 678). Right, Fig. 4b (article p. 681). The first charges of these two panels share 834 voltages."
+36,im25_1.png,"Calculation from Source Data • A. Both voltage records in original order. B. Rows 39–57 show the same small reversals, including the dip at row 44. C. The difference stays at zero. No smoothing, interpolation, voltage correction or row shift was used."
+38,im28_0.png,"Published panel • Extended Data Fig. 8d,e. Blue is the Li / Cr8O21 control, green the anode-less cell."
+38,im28_1.png,"Calculation from Source Data • Cycles 2–50, without a cycle shift. The crosses show workbook values. The two lines use positions measured from ED Fig. 8d. Cycle 1 is tabulated separately to keep the later separation visible."
+39,im27_0.png,"Calculation from Source Data • Top, voltage (V) against capacity before and after scaling Fig. 2d. Bottom, capacity residual against paired point. The navy and orange key applies to the upper panels."
+40,F4.png,"Published panel • Nature 638, Fig. 4a–g. The complete figure area is shown with its original panel arrangement and legends. The journal caption is outside the crop."
+41,im17_0.png,"Published panel • Fig. 4c, article p. 681. The capacity points analysed below."
+41,im17_1.png,"Calculation from Source Data • Top, each dot represents a triplet. Orange marks J = 0. Bottom, residuals by ending cycle. Cycle 39 has the largest absolute error. Page 44 lists all 46 results."
+42,im19_0.png,Calculation from Source Data • A. Multiply the early step by each displayed factor and recompute the 24 distances. B. All 24 errors at the early step lie below the four-decimal rounding limit. The horizontal axis at right is the ending cycle.
+45,im23_0.png,"Published panel • Left, SI Fig. 12e (stored in air, 120 °C). Right, SI Fig. 13e (carbonate electrolytes 1–4). Supplementary Information."
+46,im24_0.png,"Comparison from the supplied review • SI Fig. 12e (green) against SI Fig. 13e “carbonate electrolyte 4” (orange) in real units: overlay, end rise, point-by-point difference and closeness ranking against seven controls."
+47,im48_0.png,"Published panel • Fig. 3c, article p. 680. 19F NMR panel."
+47,im48_1.png,"Calculation from Source Data • Left, B and C overlay exactly. Right, F plotted against B under a provisional column assignment. The vertical scale on the right is intensity in arbitrary units."
+51,ST3.png,"Published panel • SI Table 3, S29. SPAN cell components, mass, active area, layer count and energy basis."
+51,ST5.png,"Published panel • SI Table 5, S31. Commercial cell supplementation. Each listed cycle precedes the corresponding recovery in Fig. 5a."

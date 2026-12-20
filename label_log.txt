@@ -1,0 +1,5 @@
+﻿M5 Fig. 5b G1 3,745th cycle points 347 H348 124.6305 I348 2.3966
+Article PDF p. 7 contains both labels. See the third legend entry in F5b.png and body text on p. 682.
+cycle 3725 Excel row 3726 Fig5a mAh/g 107.3905 absolute difference 17.2400
+cycle 3745 Excel row 3746 Fig5a mAh/g 124.6305 absolute difference 0.0000
+Results label_wymxjbkh

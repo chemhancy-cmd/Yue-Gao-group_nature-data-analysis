@@ -1,0 +1,52 @@
+﻿new_page,previous_report_page,draft_page_or_start,chapter,finding,title
+1,1,1,Overview,Quantitative review   /   20 December 2026,The Yue Gao group’s Nature paper
+2,2,2,Overview,Reading guide,Contents by cell chemistry and evidence grade
+3,3,2,Overview,Reading guide,How to interpret the evidence
+4,4,3,I   LFP,A1 / FIG. 5A,"All 12,005 efficiency values match one sequence"
+5,5,4,I   LFP,A1 / INVERSE ROUNDING,How tightly do the values fix the centre?
+6,6,5,I   LFP,A2 / ARTICLE PAGE 682,The same pattern appears in the published plot
+7,7,5–6,I   LFP,A2 / Alignment controls,Does the match depend on the order?
+8,8,7,I   LFP,A3 / FIG. 5B,Four discharge curves share voltage records
+9,9,7–8,I   LFP,A3 / Cross-pair transformation,One transformed voltage misses at the cutoff
+10,10,9,I   LFP,A3 / CROSS-PANEL CHECK,The duplicated curves end at the listed capacities
+11,12,31,I   LFP,B1 / FIG. 5A,Alternating capacities become midpoints
+12,13,32–33,I   LFP,B1 EXTENSION / FIG. 5A,A 125-cycle segment repeats after a fixed shift
+13,14,44,I   LFP,C6 / FIG. 5A,What changes at the six lithium additions?
+14,15,45,I   LFP,C7 / SI TABLES 5 AND 6,Which capacities determined the salt doses?
+15,16,45–46,I   LFP,C7 / SI Tables 5 and 6,Which record reproduces the article text?
+16,17,47,I   LFP,C11 / FIG. 5A,What lies behind the two capacity columns?
+17,11,Added,I   LFP,Label check / Fig. 5b,Which cycle does the third legend entry identify?
+18,34,34,II   SPAN,B4 / FIGS. 4D AND 4E,The two panels imply different efficiencies
+19,35,34–35,II   SPAN,B4 / Fig. 4e,Four cycles on a common charge and energy basis
+20,36,10,II   SPAN,B5 / FIG. 4D,The ratio reveals a moving voltage grid
+21,37,11,II   SPAN,B5 / SENSITIVITY ANALYSIS,Why 501 matches and 37 matches both matter
+22,38,12,II   SPAN,B5 / TESTING EXACTNESS,Local agreement does not guarantee one exact fit
+23,39,15,II   SPAN,B5 / Starting-phase sensitivity,A second parameter choice fits 503 of 508 rows
+24,40,16,II   SPAN,B6 / FIG. 4D,A separate grid appears in the capacity column
+25,41,13,II   SPAN,B5 and B6 / Capacity precision,Can extra capacity digits explain the energy values?
+26,42,13–14,II   SPAN,B5 / Unrounded values,How much can a reconstruction establish?
+27,43,21,II   SPAN,B8 / ED FIGS. 9F AND 9H,Do the two cathode images show a common field?
+28,44,21–22,II   SPAN,B8 / ED Fig. 9f and 9h,The overlap and the scale bars require separate checks
+29,33,36,II   SPAN,C3 / FIG. 4D,What is the denominator for 80.1% retention?
+30,31,37–38,II   SPAN,C4 / FIG. 4G AND SI TABLE 3,Which discharge supports 388 Wh/kg?
+31,32,42–43,II   SPAN,C5 / INVENTORY MODEL,An inventory crossing is not an exhaustion date
+32,30,39,II   SPAN,C12 / FIG. 4G,The supply curve continues above 4.0 V
+33,29,30,II   SPAN,C13 / FIG. 4F AND ED FIG. 9Q,A similar pouch appears in two supply illustrations
+34,27,40,II   SPAN,Q / SI TABLE 3 AND ED FIG. 9,What would supplying 61 Ah require?
+35,28,40–41,II   SPAN,Q / SI Table 3 and ED Fig. 9q,How much material enters and leaves the cell?
+36,18,25,III   Cr8O21,B2 / FIGS. 2D AND 4B,The two first charges share 834 voltage readings
+37,19,25–26,III   Cr8O21,B2 / Figs. 2d and 4b,"The shared voltage sequence, row by row"
+38,21,28–29,III   Cr8O21,B3 / Fig. 4c and ED Fig. 8d,Which Cr8O21 cell does Fig. 4c represent?
+39,20,27,III   Cr8O21,C1 / Figs. 2d and 4b,How the capacity axes are related
+40,26 / 21,29 / added panel,III   Cr8O21,C8 / Fig. 4b and 4c,Do the first two discharge capacities agree?
+41,22,17–18,III   Cr8O21,C2 / FIG. 4C,All 46 second differences fit one common spacing
+42,23,19,III   Cr8O21,C2 / ESTIMATING THE SPACING,Can the early cycles identify the later spacing?
+43,24,20,III   Cr8O21,C2 / RECONSTRUCTING THE LEVELS,One model also fits all 48 printed capacities
+44,25,54,III   Cr8O21,C2 / Complete calculation,All 46 signed multipliers and residuals
+45,45,23,IV   Supporting measurements,B7 / SI FIGS. 12E AND 13E,Two supplementary charge traces almost coincide
+46,46,24,IV   Supporting measurements,B7 / SI Figs. 12e and 13e,The close match extends through the final rise
+47,47,48,IV   Supporting measurements,C9 / FIG. 3C,The NMR export leaves the axes ambiguous
+48,50,51 / 43,V   Independent review,DECISION GUIDE,What an independent reviewer can resolve
+49,51,52,V   Independent review,ORIGINAL RECORDS,What an independent reviewer should request
+50,52,53,Appendix,SOURCES AND REPRODUCIBILITY,Source register and reproduction guide
+51,53,Added,Appendix,Source tables / SPAN and commercial cells,"Two cell designs, two sets of assumptions"

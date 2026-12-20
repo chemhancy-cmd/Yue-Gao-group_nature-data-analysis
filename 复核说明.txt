@@ -1,0 +1,39 @@
+﻿高悦课题组的《自然》论文数据复核　｜　中文版配套材料
+2026 年 12 月 20 日
+论文 DOI　10.1038/s41586-024-08465-y
+
+一　查阅顺序
+
+中文版 Gao_Group_Nature_Review_ZH.pdf 与英文版 Gao_Group_Nature_Review_EN.pdf 均为 51 页。两版的页码、证据编号和公式编号一一对应。报告及可编辑的 Word 版本均在 reports 文件夹内。
+page_index_ZH.csv 列出中英文标题和对应页码。illustrations_ZH.csv 可查中文图注与插图文件。英文索引及英文复算说明 README.txt 一并保留。
+第 4–17 页为磷酸铁锂，第 18–35 页为 SPAN，第 36–44 页为 Cr₈O₂₁。其余测试见第 45–47 页。第 48–49 页为建议调取的原始资料。
+
+二　先查源文件，再看逐行结果
+
+inputs 目录中的四份工作簿是论文配套数据。它们不能代替测试仪的原始数据库。请在副本上操作。inputs 文件夹内另附论文全文（2025 Nature extra Li supply.pdf）和完整补充信息（Nature chen SI.pdf）。两份 PDF 与四份工作簿均按原文件收录，版本校验前缀见报告第 50 页。原始仪器记录及实验记录本未取得。
+illustrations 为实际排入报告的图件。以 im 开头的文件提取自所提供的英文初稿。published_panels 中另外保留从论文和补充信息 PDF 截取的图版，panel_register.csv 记录页码、裁切范围与校验值。二者取景范围可能不同。
+复核包保留英文版程序、表头和日志，便于按同一组列名运行脚本。不需要编程也可以直接打开 results 目录中的 CSV 文件。
+
+三　重点数据与报告页码
+
+第 4–7 页　efficiency.csv、pdf_markers.csv。前者核对 12,005 个效率值，后者核对已发表 PDF 的矢量标记位置。两者针对同一组数据。
+第 8–10 页　curve_pairs.csv。L 对 R、O 对 U 是组内直接比较，L 对 O 是跨组变换，末点有 8 mV 例外。
+第 11–17 页　midpoints.csv、shift436.csv、supplementation.csv、retention.csv、cycle_label.csv。
+第 18–26 页　ratio.csv、ratio_windows.csv、slope_bounds.csv、capacity_grid.csv。比值模型中，in_box 允许双列舍入，direct_E 固定表列容量。另一个模型的分段起点检验见 phase_check_log.txt。
+第 29–35 页　inventory.csv 给出两种累计差值。两种模型均无法直接测量金属锂的剩余量。
+第 36–40 页　voltage_pairs.csv、voltage_offsets.csv、supply_control.csv 及根目录 control_comparison.txt。
+第 41–44 页　cr_ledger.csv 和 step_controls.csv。第 44 页残差已经乘以 10 的六次方。前两个未通过的早期窗口亦保留在数据表中。
+
+四　复算命令
+
+在解压目录下使用 Python 3.11 或更高版本。主要程序依赖 NumPy 2 与 openpyxl。PDF 矢量读取另需 pypdf，裁图需 Pillow 与 pypdfium2。详见 README.txt。
+
+python verify.py inputs "inputs/2025 Nature extra Li supply.pdf"
+python math_checks.py
+python controls.py
+python phase_check.py
+python check_label.py "inputs/2025 Nature extra Li supply.pdf"
+python inputs/check_cr.py
+
+按以上命令可同时复算论文矢量标记。裁图命令见 README.txt。复核时重新生成的 20 份结果表和 17 张出版物截图均与存档逐字节一致，详见 Reproduction.csv。这项检查仅验证计算与裁图能否重复，无法据此认定数据真伪或人员责任。
+SHA256.txt 列出包中其余文件的完整校验值。B7、B8 与 C13 的配准统计来自英文初稿。相应原始脚本并未随稿附上。本包保留图件供检查，不声称已独立复现这些配准结果。
